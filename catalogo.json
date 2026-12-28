@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-23",
+  "atualizado_em": "2026-12-28",
   "repo": "bonijoao/tidyprf-dados",
   "release_tag": "dados-v1",
   "base_url": "https://github.com/bonijoao/tidyprf-dados/releases/download/dados-v1/",
@@ -145,10 +145,10 @@
         },
         "acidentes_2026.parquet": {
           "url": "https://github.com/bonijoao/tidyprf-dados/releases/download/dados-v1/acidentes_2026.parquet",
-          "tamanho_mb": 10.44,
-          "linhas": 509188,
-          "atualizado_em": "2026-11-23",
-          "origem_sha256": "cb175bbf57051bdb9c8b5465a4d0edc598b833011120b563eebeab037de1410e"
+          "tamanho_mb": 11.44,
+          "linhas": 556719,
+          "atualizado_em": "2026-12-28",
+          "origem_sha256": "7fd5517b9bea9e20fdcd6fa0e230653a793444a598d224800a23a85b2fa7604f"
         }
       }
     },
@@ -293,10 +293,10 @@
         },
         "datatran_2026.parquet": {
           "url": "https://github.com/bonijoao/tidyprf-dados/releases/download/dados-v1/datatran_2026.parquet",
-          "tamanho_mb": 2.68,
-          "linhas": 61212,
-          "atualizado_em": "2026-11-23",
-          "origem_sha256": "1809ee0f19b4a9de48cd0cebb4ed39eda89b26133382c3e93df4aa76b725ebd1"
+          "tamanho_mb": 2.95,
+          "linhas": 67389,
+          "atualizado_em": "2026-12-28",
+          "origem_sha256": "aa4d19fd63de662c25537cc4408c466456db19d69df93d56d7e20c694c8c11f4"
         }
       }
     },
